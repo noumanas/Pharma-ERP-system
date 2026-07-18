@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /private/tmp/claude-501/-Users-macbookpro2018-Documents-pharma-ERP-system/2e71f451-59db-49c1-b47f-1661ea947e41/scratchpad)",
+      "Bash(rm -rf pharma-erp-scaffold)",
+      "Bash(npx --yes create-next-app@latest pharma-erp-scaffold --ts --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --disable-git)",
+      "Bash(node -e ' *)"
+    ]
+  }
+}
